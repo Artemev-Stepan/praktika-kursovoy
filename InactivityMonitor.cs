@@ -19,7 +19,6 @@ namespace concept_FabricaStore
             timer = new Timer { Interval = 1000 }; // Проверка каждую секунду
             timer.Tick += Timer_Tick;
         }
-
         /// <summary>Читает настройку времени бездействия из App.config (по умолчанию 30 сек).</summary>
         private static int ReadTimeoutFromConfig()
         {
@@ -29,6 +28,7 @@ namespace concept_FabricaStore
                 return seconds;
             return 30;
         }
+
 
         public void Start()
         {
