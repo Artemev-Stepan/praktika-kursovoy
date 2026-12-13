@@ -373,6 +373,7 @@ namespace concept_FabricaStore
         public void Dispose() { connection.Dispose(); }
     }
 
+
     internal static class Passwords
     {
         public static byte[] Salt()
