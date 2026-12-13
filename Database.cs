@@ -374,6 +374,7 @@ namespace concept_FabricaStore
     }
 
 
+
     internal static class Passwords
     {
         public static byte[] Salt()
