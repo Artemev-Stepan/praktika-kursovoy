@@ -29,7 +29,6 @@ namespace concept_FabricaStore
             return 30;
         }
 
-
         public void Start()
         {
             if (isRunning) return;
