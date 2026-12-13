@@ -21,6 +21,7 @@ namespace concept_FabricaStore
             {
                 try { Database.Initialize(); break; }
                 catch (Exception error)
+
                 {
                     ErrorLog.Write(error);
                     MessageBox.Show("Не удалось запустить приложение.\n" + DataErrors.Describe(error) +
