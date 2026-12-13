@@ -101,7 +101,6 @@ namespace concept_FabricaStore
             SetCaptchaVisible(false);
             FormClosed += (s, e) => { if (captcha.Image != null) captcha.Image.Dispose(); };
         }
-
         /// <summary>Загружает список активных пользователей из БД в выпадающий список.</summary>
         private void LoadUsers()
         {
