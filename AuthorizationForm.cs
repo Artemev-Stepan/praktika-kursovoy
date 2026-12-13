@@ -201,6 +201,7 @@ namespace concept_FabricaStore
             return Color.FromArgb(random.Next(min, max), random.Next(min, max), random.Next(min, max));
         }
 
+
         private void Login(object sender, EventArgs e)
         {
             UserItem selectedUser = userBox.SelectedItem as UserItem;
