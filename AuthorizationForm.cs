@@ -17,7 +17,6 @@ namespace concept_FabricaStore
                 return string.IsNullOrWhiteSpace(FullName) ? Login : FullName + " (" + Login + ")";
             }
         }
-
         private const int MaxCaptchaErrors = 3;
         private const int CaptchaLength = 4;
         private const string CaptchaChars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
